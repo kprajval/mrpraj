@@ -12,3 +12,4 @@ public class MyProg {
 		System.out.println("Goodbye from my program.");
 	}
 }
+Hello world
